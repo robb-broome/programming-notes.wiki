@@ -2,7 +2,7 @@
         String === 'my string'
 
 
-### break irb
+### break rails console
         irb> a = 'string'
         irb> String = a
         irb> ! broken!
