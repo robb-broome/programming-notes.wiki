@@ -14,3 +14,7 @@
 ### Grep git history for a word in a commit
         $ git log -S'class YammerConnection' -p
 
+
+### Working with ensure
+
+    Note that the last item in the ensure block is not the return value.
