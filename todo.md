@@ -1,0 +1,1 @@
+- get zsh aliases for git working
