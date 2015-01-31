@@ -4,3 +4,8 @@
 
 - :Ex to explore
 
+- :jump
+
+- C-I and C-O to move around the jumplist
+
+- <leader>pn to edit this wiki
